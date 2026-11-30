@@ -1,0 +1,170 @@
+{
+  "fecha_ejecucion": "2026-11-29 19:09:36",
+  "base_url": "http://localhost:3350",
+  "api_url": "http://localhost:4450",
+  "navegador": "auto",
+  "totales": {
+    "disenados": 14,
+    "ejecutados": 14,
+    "pasaron": 4,
+    "fallaron": 10,
+    "bloqueados": 0,
+    "tiempo_total_seg": 113.26
+  },
+  "casos": [
+    {
+      "id": "CP-01",
+      "nombre": "Inicio de sesión válido con credenciales de administrador",
+      "tipo": "Funcional",
+      "resultado": "PASÓ",
+      "duracion_seg": 8.63,
+      "criticidad_si_falla": "-",
+      "evidencia": "evidencias/CP-01_PASÓ.png",
+      "incidente": "Sin incidentes",
+      "fecha": "2026-11-29 19:07:04"
+    },
+    {
+      "id": "CP-02",
+      "nombre": "Rechazo de inicio de sesión con credenciales inválidas",
+      "tipo": "Funcional",
+      "resultado": "PASÓ",
+      "duracion_seg": 4.54,
+      "criticidad_si_falla": "-",
+      "evidencia": "evidencias/CP-02_PASÓ.png",
+      "incidente": "Sin incidentes",
+      "fecha": "2026-11-29 19:07:12"
+    },
+    {
+      "id": "CP-03",
+      "nombre": "Registro de nuevo usuario y empresa en flujo de 2 pasos",
+      "tipo": "Funcional",
+      "resultado": "PASÓ",
+      "duracion_seg": 1.69,
+      "criticidad_si_falla": "-",
+      "evidencia": "evidencias/CP-03_PASÓ.png",
+      "incidente": "Sin incidentes",
+      "fecha": "2026-11-29 19:07:17"
+    },
+    {
+      "id": "CP-04",
+      "nombre": "Creación y visualización de un nuevo cliente",
+      "tipo": "Funcional",
+      "resultado": "PASÓ",
+      "duracion_seg": 9.72,
+      "criticidad_si_falla": "-",
+      "evidencia": "evidencias/CP-04_PASÓ.png",
+      "incidente": "Sin incidentes",
+      "fecha": "2026-11-29 19:07:30"
+    },
+    {
+      "id": "CP-05",
+      "nombre": "Validación de fechas incoherentes al crear contrato (fecha_fin < fecha_inicio)",
+      "tipo": "Funcional",
+      "resultado": "FALLÓ",
+      "duracion_seg": 11.99,
+      "criticidad_si_falla": "MODERADO",
+      "evidencia": "evidencias/CP-05_FALLÓ.png",
+      "incidente": "DEFECTO FUNCIONAL: El sistema permitió crear un contrato con fecha_fin anterior a fecha_inicio.",
+      "fecha": "2026-11-29 19:07:45"
+    },
+    {
+      "id": "CP-06",
+      "nombre": "Botón 'Editar cuenta' navega al perfil del usuario autenticado (integridad de sesión)",
+      "tipo": "Funcional",
+      "resultado": "FALLÓ",
+      "duracion_seg": 6.24,
+      "criticidad_si_falla": "GRAVE",
+      "evidencia": "evidencias/CP-06_FALLÓ.png",
+      "incidente": "DEFECTO FUNCIONAL/SEGURIDAD: Se esperaba cargar el perfil de 'editor', pero se cargó 'admin' en URL http://localhost:3350/usuarios/1/editar.",
+      "fecha": "2026-11-29 19:07:55"
+    },
+    {
+      "id": "REND-01",
+      "nombre": "Tiempo de respuesta de Login y carga de métricas en Home (< 2s)",
+      "tipo": "No Funcional - Rendimiento",
+      "resultado": "FALLÓ",
+      "duracion_seg": 8.71,
+      "criticidad_si_falla": "GRAVE",
+      "evidencia": "evidencias/REND-01_FALLÓ.png",
+      "incidente": "DEFECTO DE RENDIMIENTO: Login tardó 4.12s y carga de métricas 4.07s (umbral máximo: 2.0s; latencia artificial detectada en backend).",
+      "fecha": "2026-11-29 19:08:07"
+    },
+    {
+      "id": "REND-02",
+      "nombre": "Tiempo de carga del módulo de listado de Clientes (< 2s)",
+      "tipo": "No Funcional - Rendimiento",
+      "resultado": "FALLÓ",
+      "duracion_seg": 8.84,
+      "criticidad_si_falla": "GRAVE",
+      "evidencia": "evidencias/REND-02_FALLÓ.png",
+      "incidente": "DEFECTO DE RENDIMIENTO: El módulo Clientes tardó 4.21s en cargar (umbral máximo: 2.0s).",
+      "fecha": "2026-11-29 19:08:19"
+    },
+    {
+      "id": "USAB-01",
+      "nombre": "Adaptabilidad responsiva en dispositivo móvil (375x812) sin desbordamiento horizontal",
+      "tipo": "No Funcional - Usabilidad",
+      "resultado": "FALLÓ",
+      "duracion_seg": 10.06,
+      "criticidad_si_falla": "MODERADO",
+      "evidencia": "evidencias/USAB-01_FALLÓ.png",
+      "incidente": "DEFECTO DE USABILIDAD MÓVIL: En viewport 477px, el Drawer permanente ocupa 240px (50% de la pantalla) y scrollWidth=477px.",
+      "fecha": "2026-11-29 19:08:33"
+    },
+    {
+      "id": "SEG-01",
+      "nombre": "Control de acceso RBAC: usuario 'editor' no debe acceder a gestión de Usuarios",
+      "tipo": "Seguridad - OWASP A01",
+      "resultado": "FALLÓ",
+      "duracion_seg": 10.55,
+      "criticidad_si_falla": "CRITICO",
+      "evidencia": "evidencias/SEG-01_FALLÓ.png",
+      "incidente": "VULNERABILIDAD CRÍTICA (OWASP A01 - Broken Access Control): El usuario 'editor' obtuvo rol 'administrador' por defecto en frontend y accedió al módulo restringido /usuarios.",
+      "fecha": "2026-11-29 19:08:47"
+    },
+    {
+      "id": "SEG-02",
+      "nombre": "Limpieza completa de sesión y almacenamiento seguro de JWT al hacer Logout",
+      "tipo": "Seguridad - OWASP A07",
+      "resultado": "FALLÓ",
+      "duracion_seg": 9.31,
+      "criticidad_si_falla": "GRAVE",
+      "evidencia": "evidencias/SEG-02_FALLÓ.png",
+      "incidente": "VULNERABILIDAD (OWASP A07): JWT almacenado en localStorage=SÍ (riesgo ante XSS) y clave 'role' residual tras logout='administrador'.",
+      "fecha": "2026-11-29 19:09:00"
+    },
+    {
+      "id": "SEG-03",
+      "nombre": "Protección de rutas privadas en Frontend y endpoints críticos en Backend sin JWT",
+      "tipo": "Seguridad - OWASP A01",
+      "resultado": "FALLÓ",
+      "duracion_seg": 0.59,
+      "criticidad_si_falla": "CRITICO",
+      "evidencia": "evidencias/SEG-03_FALLÓ.png",
+      "incidente": "VULNERABILIDAD CRÍTICA (OWASP A01 - IDOR / Endpoints sin autenticación): Se obtuvo acceso público sin JWT a: /auditoria (HTTP 200), /empresas (HTTP 200), /usuarios/1 (HTTP 200).",
+      "fecha": "2026-11-29 19:09:04"
+    },
+    {
+      "id": "SEG-04",
+      "nombre": "Prevención de inyección XSS almacenada en formulario de Clientes",
+      "tipo": "Seguridad - OWASP A03",
+      "resultado": "FALLÓ",
+      "duracion_seg": 10.61,
+      "criticidad_si_falla": "MODERADO",
+      "evidencia": "evidencias/SEG-04_FALLÓ.png",
+      "incidente": "OBSERVACIÓN DE SEGURIDAD (OWASP A03): React escapó la ejecución del script, pero el backend aceptó y persistió etiquetas HTML/JS sin sanitizar en la base de datos.",
+      "fecha": "2026-11-29 19:09:18"
+    },
+    {
+      "id": "SEG-05",
+      "nombre": "Restricción de tipo de archivo en carga de documentos de Contratos",
+      "tipo": "Seguridad - OWASP A04",
+      "resultado": "FALLÓ",
+      "duracion_seg": 11.78,
+      "criticidad_si_falla": "GRAVE",
+      "evidencia": "evidencias/SEG-05_FALLÓ.png",
+      "incidente": "VULNERABILIDAD GRAVE (OWASP A04 - Unrestricted File Upload): El backend aceptó un archivo .html en lugar de validar MIME type / firma PDF (%PDF-) y tamaño máximo.",
+      "fecha": "2026-11-29 19:09:33"
+    }
+  ]
+}
