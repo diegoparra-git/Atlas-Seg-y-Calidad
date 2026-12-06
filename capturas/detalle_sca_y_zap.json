@@ -1,0 +1,1670 @@
+{
+  "sca": {
+    "backend": {
+      "summary": {
+        "info": 0,
+        "low": 0,
+        "moderate": 2,
+        "high": 7,
+        "critical": 1,
+        "total": 10
+      },
+      "packages": [
+        {
+          "package": "body-parser",
+          "severity": "high",
+          "range": "<=1.20.8 || 2.0.0-beta.1 - 2.0.2",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement",
+              "severity": "low",
+              "url": "https://github.com/advisories/GHSA-v422-hmwv-36x6",
+              "cvss": 3.7,
+              "cwe": [
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-27r3-jxmh-p828",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-248"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "brace-expansion",
+          "severity": "high",
+          "range": "<=1.1.20",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-f886-m6hf-6m8v",
+              "cvss": 6.5,
+              "cwe": [
+                "CWE-400"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-3jxr-9vmj-r5cp",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-mh99-v99m-4gvg",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-rgw5-rvv9-x895",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-q2hr-2g5m-vwhr",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-qhr7-859c-m2p7",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-674"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-6j4f-fj2g-mc7p",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-674"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "express",
+          "severity": "high",
+          "range": "4.0.0-rc1 - 4.22.2 || 5.0.0-alpha.1 - 5.0.1",
+          "fixAvailable": true,
+          "advisories": []
+        },
+        {
+          "package": "jws",
+          "severity": "high",
+          "range": "<3.2.3",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "auth0/node-jws Improperly Verifies HMAC Signature",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-869p-cjfg-cm3x",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-347"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "minimatch",
+          "severity": "high",
+          "range": "<=3.1.3",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-3ppc-4f35-3m26",
+              "cvss": 0,
+              "cwe": [
+                "CWE-1333"
+              ]
+            },
+            {
+              "title": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-7r86-cg39-jmmj",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-23c5-xmqv-rm74",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-1333"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "morgan",
+          "severity": "moderate",
+          "range": "<=1.12.0",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "morgan vulnerable to Log Forging via unneutralized control characters in :remote-user",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-4vj7-5mj6-jm8m",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-117"
+              ]
+            },
+            {
+              "title": "morgan vulnerable to Log Forging via unescaped Unicode line separators",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-jxfw-x594-9x9m",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-117"
+              ]
+            },
+            {
+              "title": "morgan vulnerable to Log Injection via unescaped double quote in quoted log fields",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-9f6g-j8ch-79g4",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-117"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "path-to-regexp",
+          "severity": "high",
+          "range": "<0.1.13",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple route parameters",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-37ch-88jc-xwx2",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-1333"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "picomatch",
+          "severity": "high",
+          "range": "<=2.3.1",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-3v7f-55p6-f55p",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-c2c7-rcm5-vvqj",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-1333"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "proxy-addr",
+          "severity": "critical",
+          "range": "1.1.0 - 2.0.7",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
+              "severity": "critical",
+              "url": "https://github.com/advisories/GHSA-jqcg-44mw-7w3h",
+              "cvss": 9.1,
+              "cwe": [
+                "CWE-290",
+                "CWE-348",
+                "CWE-697"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "qs",
+          "severity": "moderate",
+          "range": "<=6.16.0",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "qs's arrayLimit bypass in comma parsing allows denial of service",
+              "severity": "low",
+              "url": "https://github.com/advisories/GHSA-w7fw-mjwx-w883",
+              "cvss": 3.7,
+              "cwe": [
+                "CWE-20"
+              ]
+            },
+            {
+              "title": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-6rw7-vpxm-498p",
+              "cvss": 3.7,
+              "cwe": [
+                "CWE-20"
+              ]
+            },
+            {
+              "title": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-q8mj-m7cp-5q26",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-476"
+              ]
+            },
+            {
+              "title": "qs: Denial of Service via Attacker Controlled isBuffer",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-4mjr-xmp4-gh2g",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-248",
+                "CWE-703"
+              ]
+            },
+            {
+              "title": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-6pq8-jhm2-2vcw",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-248",
+                "CWE-704"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "frontend": {
+      "summary": {
+        "info": 0,
+        "low": 1,
+        "moderate": 6,
+        "high": 17,
+        "critical": 1,
+        "total": 25
+      },
+      "packages": [
+        {
+          "package": "@babel/core",
+          "severity": "low",
+          "range": "<=7.29.0",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "@babel/core: Arbitrary File Read via sourceMappingURL Comment",
+              "severity": "low",
+              "url": "https://github.com/advisories/GHSA-4x5r-pxfx-6jf8",
+              "cvss": 3.2,
+              "cwe": [
+                "CWE-22",
+                "CWE-200"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "@humanfs/node",
+          "severity": "moderate",
+          "range": "<0.16.8",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "humanfs: Recursive copy follows symlinked files and copies data from outside the source tree",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-p498-v437-472g",
+              "cvss": 0,
+              "cwe": [
+                "CWE-22"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "ajv",
+          "severity": "moderate",
+          "range": "<6.14.0",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "ajv has ReDoS when using `$data` option",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-2g4f-4pwh-qvx6",
+              "cvss": 0,
+              "cwe": [
+                "CWE-400",
+                "CWE-1333"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "axios",
+          "severity": "high",
+          "range": "1.0.0 - 1.19.0",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "Axios has a NO_PROXY Hostname Normalization Bypass that Leads to SSRF",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-3p68-rc4w-qgx5",
+              "cvss": 4.8,
+              "cwe": [
+                "CWE-441",
+                "CWE-918"
+              ]
+            },
+            {
+              "title": "Axios: Authentication Bypass via Prototype Pollution Gadget in `validateStatus` Merge Strategy",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-w9j2-pvgh-6h63",
+              "cvss": 4.8,
+              "cwe": [
+                "CWE-287",
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: Incomplete Fix for CVE-2025-62718 — NO_PROXY Protection Bypassed via RFC 1122 Loopback Subnet (127.0.0.0/8) in Axios 1.15.0",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-pmwg-cvhr-8vh7",
+              "cvss": 7.2,
+              "cwe": [
+                "CWE-183",
+                "CWE-441",
+                "CWE-918"
+              ]
+            },
+            {
+              "title": "Axios: Invisible JSON Response Tampering via Prototype Pollution Gadget in `parseReviver`",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-3w6x-2g7m-8v23",
+              "cvss": 6.5,
+              "cwe": [
+                "CWE-915",
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: Null Byte Injection via Reverse-Encoding in AxiosURLSearchParams",
+              "severity": "low",
+              "url": "https://github.com/advisories/GHSA-xhjh-pmcv-23jw",
+              "cvss": 3.7,
+              "cwe": [
+                "CWE-116",
+                "CWE-626"
+              ]
+            },
+            {
+              "title": "Axios: CRLF Injection in multipart/form-data body via unsanitized blob.type in formDataToStream",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-445q-vr5w-6q77",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-93"
+              ]
+            },
+            {
+              "title": "Axios: no_proxy bypass via IP alias allows SSRF",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-m7pr-hjqh-92cm",
+              "cvss": 6.8,
+              "cwe": [
+                "CWE-918"
+              ]
+            },
+            {
+              "title": "Axios' HTTP adapter-streamed uploads bypass maxBodyLength when maxRedirects: 0",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-5c9x-8gcm-mpgx",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "Axios: HTTP adapter streamed responses bypass maxContentLength",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-vf2m-468p-8v99",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "Axios: Prototype Pollution Gadgets - Response Tampering, Data Exfiltration, and Request Hijacking",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-pf86-5x62-jrwf",
+              "cvss": 7.4,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: Header Injection via Prototype Pollution",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-6chq-wfr3-2hj9",
+              "cvss": 7.4,
+              "cwe": [
+                "CWE-113",
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: XSRF Token Cross-Origin Leakage via Prototype Pollution Gadget in `withXSRFToken` Boolean Coercion",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-xx6v-rp6x-q39c",
+              "cvss": 5.4,
+              "cwe": [
+                "CWE-183",
+                "CWE-201"
+              ]
+            },
+            {
+              "title": "Axios is Vulnerable to Denial of Service via __proto__ Key in mergeConfig",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-43fc-jf86-j433",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-754",
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios has prototype pollution read-side gadgets in HTTP adapter that allow credential injection and request hijacking",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-q8qp-cvcw-x6jj",
+              "cvss": 7.4,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios has Unrestricted Cloud Metadata Exfiltration via Header Injection Chain",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-fvcv-3m26-pcqx",
+              "cvss": 4.8,
+              "cwe": [
+                "CWE-113",
+                "CWE-444",
+                "CWE-918"
+              ]
+            },
+            {
+              "title": "Axios: unbounded recursion in toFormData causes DoS via deeply nested request data",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-62hf-57xw-28j9",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-674"
+              ]
+            },
+            {
+              "title": "Axios: Regular Expression Denial of Service (ReDoS) via Cookie Name Injection",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-hfxv-24rg-xrqf",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-1333"
+              ]
+            },
+            {
+              "title": "Allocation of Resources Without Limits or Throttling in Axios",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-777c-7fjr-54vf",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "Axios: Proxy-Authorization Credential Leak to Origin Server Across HTTP-to-HTTPS Redirect in Axios Node.js HTTP Adapter",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-p92q-9vqr-4j8v",
+              "cvss": 0,
+              "cwe": [
+                "CWE-201"
+              ]
+            },
+            {
+              "title": "Axios: Proxy-Authorization header leaks to redirect target when proxy is re-evaluated to direct connection",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-j5f8-grm9-p9fc",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-200"
+              ]
+            },
+            {
+              "title": "axios Vulnerable to Credential Theft and Response Hijacking via Prototype Pollution Gadget in Config Merge",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-3g43-6gmg-66jw",
+              "cvss": 7,
+              "cwe": [
+                "CWE-94",
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "axios Vulnerable to Full Man-in-the-Middle via Prototype Pollution Gadget in `config.proxy`",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-35jp-ww65-95wh",
+              "cvss": 8.7,
+              "cwe": [
+                "CWE-441",
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "axios has DoS & Header Injection via Prototype Pollution Read-Side Gadgets in axios merge functions",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-898c-q2cr-xwhg",
+              "cvss": 4.8,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: Prototype pollution gadgets can alter axios request construction",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-mmx7-hfxf-jppx",
+              "cvss": 0,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: Deep formToJSON Key Recursion Can Cause Denial of Service",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-pmv8-rq9r-6j72",
+              "cvss": 0,
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "Axios: HTTP/2 streamed uploads bypass `maxBodyLength`",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-mwf2-3pr3-8698",
+              "cvss": 0,
+              "cwe": [
+                "CWE-400"
+              ]
+            },
+            {
+              "title": "Axios: Nested axios option objects can consume polluted prototype values",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-7q8q-rj6j-mhjq",
+              "cvss": 0,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: Fetch adapter `ReadableStream` uploads bypass `maxBodyLength`",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-jqh4-m9w3-8hp9",
+              "cvss": 0,
+              "cwe": [
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "Axios: Excessive recursion in formDataToJSON can cause denial of service",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-42h9-826w-cgv3",
+              "cvss": 0,
+              "cwe": [
+                "CWE-400",
+                "CWE-674"
+              ]
+            },
+            {
+              "title": "Axios: Prototype pollution gadget in fetch adapter can alter outbound requests",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-vh66-26gq-q6x8",
+              "cvss": 0,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-9fr6-4gfg-395g",
+              "cvss": 0,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-3pq3-5fj3-cg6v",
+              "cvss": 0,
+              "cwe": [
+                "CWE-918"
+              ]
+            },
+            {
+              "title": "Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-542g-h47m-68v8",
+              "cvss": 0,
+              "cwe": [
+                "CWE-400"
+              ]
+            },
+            {
+              "title": "Axios: Header Injection via Inherited headers After Minimal Interceptor",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-j8rh-479h-cp32",
+              "cvss": 0,
+              "cwe": [
+                "CWE-74",
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-4hqw-qxg8-jxx2",
+              "cvss": 0,
+              "cwe": [
+                "CWE-74",
+                "CWE-693",
+                "CWE-1321"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "baseline-browser-mapping",
+          "severity": "moderate",
+          "range": ">=2.0.0 <2.11.0",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "baseline-browser-mapping process termination on invalid input causes denial of service",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-w5vr-8v7q-w6rv",
+              "cvss": 0,
+              "cwe": [
+                "CWE-705"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "brace-expansion",
+          "severity": "high",
+          "range": "<=1.1.20",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-f886-m6hf-6m8v",
+              "cvss": 6.5,
+              "cwe": [
+                "CWE-400"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-3jxr-9vmj-r5cp",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-mh99-v99m-4gvg",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-rgw5-rvv9-x895",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-q2hr-2g5m-vwhr",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-qhr7-859c-m2p7",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-674"
+              ]
+            },
+            {
+              "title": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-6j4f-fj2g-mc7p",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-674"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "browserslist",
+          "severity": "high",
+          "range": "<=4.28.6",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "Browserslist: Unbounded memory growth (no cache eviction) via distinct query results, leading to eventual OOM",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-c83g-rgw3-j3cx",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "Browserslist: Uncaught crash / prototype write via untrusted browserslist-stats.json custom stats (normalizeStats)",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-73wf-gq98-2v4g",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-248",
+                "CWE-1321"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "cross-spawn",
+          "severity": "critical",
+          "range": "7.0.0 - 7.1.0",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "cross-spawn: Command injection on Windows when spawning batch files",
+              "severity": "critical",
+              "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+              "cvss": 0,
+              "cwe": [
+                "CWE-78"
+              ]
+            },
+            {
+              "title": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-m6qr-m48x-3xhh",
+              "cvss": 0,
+              "cwe": [
+                "CWE-88"
+              ]
+            },
+            {
+              "title": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-w3gc-668g-rf8f",
+              "cvss": 8.1,
+              "cwe": [
+                "CWE-78"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "flatted",
+          "severity": "high",
+          "range": "<=3.4.1",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "flatted vulnerable to unbounded recursion DoS in parse() revive phase",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-25h7-pfq9-p65f",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-674"
+              ]
+            },
+            {
+              "title": "Prototype Pollution via parse() in NodeJS flatted",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-rf6f-7fwh-wjgh",
+              "cvss": 0,
+              "cwe": [
+                "CWE-915",
+                "CWE-1321"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "follow-redirects",
+          "severity": "moderate",
+          "range": "<=1.15.11",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "follow-redirects leaks Custom Authentication Headers to Cross-Domain Redirect Targets",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-r4q5-vmmm-2653",
+              "cvss": 0,
+              "cwe": [
+                "CWE-200"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "form-data",
+          "severity": "high",
+          "range": "4.0.0 - 4.0.5",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "form-data: CRLF injection in form-data via unescaped multipart field names and filenames",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-hmw2-7cc7-3qxx",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-93"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "js-yaml",
+          "severity": "high",
+          "range": "4.0.0 - 4.3.1",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-h67p-54hq-rp68",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "js-yaml: YAML merge-key chains can force quadratic CPU consumption",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-52cp-r559-cp3m",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-5p4m-2wfm-xmqj",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-2883-xcg3-v3hh",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "lodash",
+          "severity": "high",
+          "range": "4.0.0 - 4.17.23",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "lodash vulnerable to Code Injection via `_.template` imports key names",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-r5fr-rjxr-66jc",
+              "cvss": 8.1,
+              "cwe": [
+                "CWE-94"
+              ]
+            },
+            {
+              "title": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-xxjr-mmjv-4gpg",
+              "cvss": 6.5,
+              "cwe": [
+                "CWE-1321"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "lodash-es",
+          "severity": "high",
+          "range": "4.0.0 - 4.17.23",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "lodash vulnerable to Code Injection via `_.template` imports key names",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-r5fr-rjxr-66jc",
+              "cvss": 8.1,
+              "cwe": [
+                "CWE-94"
+              ]
+            },
+            {
+              "title": "Lodash has Prototype Pollution Vulnerability in `_.unset`, `_.omit`, and `_.pullAt` functions",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-xxjr-mmjv-4gpg",
+              "cvss": 6.5,
+              "cwe": [
+                "CWE-1321"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "minimatch",
+          "severity": "high",
+          "range": "<=3.1.3",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-3ppc-4f35-3m26",
+              "cvss": 0,
+              "cwe": [
+                "CWE-1333"
+              ]
+            },
+            {
+              "title": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-7r86-cg39-jmmj",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-23c5-xmqv-rm74",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-1333"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "nanoid",
+          "severity": "high",
+          "range": "<=3.3.17",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "nanoid: non-secure generators can loop indefinitely with negative size",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-28wg-ghj8-5hjv",
+              "cvss": 5.9,
+              "cwe": [
+                "CWE-835"
+              ]
+            },
+            {
+              "title": "nanoid: custom generators can loop indefinitely when size is zero",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-2v37-7h3g-55p8",
+              "cvss": 5.9,
+              "cwe": [
+                "CWE-835"
+              ]
+            },
+            {
+              "title": "nanoid: Integer Overflow or Wraparound",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-xwg4-73v4-xw9w",
+              "cvss": 7.4,
+              "cwe": [
+                "CWE-190"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "picomatch",
+          "severity": "high",
+          "range": "<=2.3.1 || 4.0.0 - 4.0.3",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-3v7f-55p6-f55p",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-3v7f-55p6-f55p",
+              "cvss": 5.3,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-c2c7-rcm5-vvqj",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-1333"
+              ]
+            },
+            {
+              "title": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-c2c7-rcm5-vvqj",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-1333"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "postcss",
+          "severity": "high",
+          "range": "<=8.5.22",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-qx2v-qp2m-jg93",
+              "cvss": 6.1,
+              "cwe": [
+                "CWE-79"
+              ]
+            },
+            {
+              "title": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-6g55-p6wh-862q",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-22",
+                "CWE-200"
+              ]
+            },
+            {
+              "title": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-fxqj-rqcc-2cmp",
+              "cvss": 0,
+              "cwe": [
+                "CWE-22",
+                "CWE-200"
+              ]
+            },
+            {
+              "title": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-r28c-9q8g-f849",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-22"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "postcss-selector-parser",
+          "severity": "moderate",
+          "range": "<=6.1.4",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "postcss-selector-parser allows denial of service through uncontrolled AST recursion",
+              "severity": "low",
+              "url": "https://github.com/advisories/GHSA-w9m9-85wc-3x92",
+              "cvss": 4.3,
+              "cwe": [
+                "CWE-404"
+              ]
+            },
+            {
+              "title": "PostCSS: Quadratic complexity in flat selector parsing allows CPU exhaustion",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-rj75-hqrm-r3gf",
+              "cvss": 5.9,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "react-router",
+          "severity": "high",
+          "range": "6.0.0 - 7.18.4",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "React Router vulnerable to XSS via Open Redirects",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-2w69-qvjg-hvjx",
+              "cvss": 8,
+              "cwe": [
+                "CWE-79"
+              ]
+            },
+            {
+              "title": "React Router's vendored turbo-stream v2 allows arbitrary constructor invocation via TYPE_ERROR deserialization leading to Unauth RCE",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-49rj-9fvp-4h2h",
+              "cvss": 8.1,
+              "cwe": [
+                "CWE-502"
+              ]
+            },
+            {
+              "title": "React Router vulnerable to XSS in unstable RSC redirect handling via javascript: redirect targets",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-8646-j5j9-6r62",
+              "cvss": 8,
+              "cwe": [
+                "CWE-79"
+              ]
+            },
+            {
+              "title": "React Router vulnerable to DoS via unbounded path expansion in __manifest endpoint",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-8x6r-g9mw-2r78",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400"
+              ]
+            },
+            {
+              "title": "React Router vulnerable to Denial of Service via reflected user input in single-fetch",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-rxv8-25v2-qmq8",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-770"
+              ]
+            },
+            {
+              "title": "React Router has CSRF issue in Action/Server Action Request Processing",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-h5cw-625j-3rxh",
+              "cvss": 6.5,
+              "cwe": [
+                "CWE-346",
+                "CWE-352"
+              ]
+            },
+            {
+              "title": "React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass)",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-wrjc-x8rr-h8h6",
+              "cvss": 0,
+              "cwe": [
+                "CWE-601"
+              ]
+            },
+            {
+              "title": "React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-337j-9hxr-rhxg",
+              "cvss": 6.1,
+              "cwe": [
+                "CWE-470"
+              ]
+            },
+            {
+              "title": "React Router: Unauthenticated Denial of Service via Inefficient Route Matching",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-chx6-hx7r-mcp5",
+              "cvss": 0,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "React Router's same-origin redirect with path starting // causes open redirect via protocol-relative URL reinterpretation",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-2j2x-hqr9-3h42",
+              "cvss": 0,
+              "cwe": [
+                "CWE-601"
+              ]
+            },
+            {
+              "title": "React Router: Open redirect leading to XSS",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-jjmj-jmhj-qwj2",
+              "cvss": 6.9,
+              "cwe": [
+                "CWE-79",
+                "CWE-601"
+              ]
+            },
+            {
+              "title": "React Router has stored XSS via unescaped Location header in prerendered redirect HTML",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-f22v-gfqf-p8f3",
+              "cvss": 5.4,
+              "cwe": [
+                "CWE-79"
+              ]
+            },
+            {
+              "title": "React Router SSR XSS in ScrollRestoration",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-8v8x-cx79-35w7",
+              "cvss": 8.2,
+              "cwe": [
+                "CWE-79"
+              ]
+            },
+            {
+              "title": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-400",
+                "CWE-407"
+              ]
+            },
+            {
+              "title": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
+              "cvss": 7.4,
+              "cwe": [
+                "CWE-1321"
+              ]
+            },
+            {
+              "title": "React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-7m2v-44vx-v55w",
+              "cvss": 0,
+              "cwe": [
+                "CWE-601"
+              ]
+            },
+            {
+              "title": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
+              "cvss": 0,
+              "cwe": [
+                "CWE-400",
+                "CWE-1333"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "react-router-dom",
+          "severity": "high",
+          "range": "7.0.0-pre.0 - 7.11.0",
+          "fixAvailable": true,
+          "advisories": []
+        },
+        {
+          "package": "rollup",
+          "severity": "high",
+          "range": "4.0.0 - 4.58.0",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "Rollup 4 has Arbitrary File Write via Path Traversal",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-mw96-cpmx-2vgc",
+              "cvss": 0,
+              "cwe": [
+                "CWE-22"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "source-map-js",
+          "severity": "high",
+          "range": "1.0.0 - 1.2.1",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "source-map-js allows event-loop denial of service through indexed source-map section offsets",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-68fv-2mgg-jv7q",
+              "cvss": 7.5,
+              "cwe": [
+                "CWE-1284"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "vite",
+          "severity": "high",
+          "range": "7.0.0 - 7.3.6",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-4w7w-66w2-5vf9",
+              "cvss": 0,
+              "cwe": [
+                "CWE-22",
+                "CWE-200"
+              ]
+            },
+            {
+              "title": "Vite: `server.fs.deny` bypassed with queries",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-v2wj-q39q-566r",
+              "cvss": 0,
+              "cwe": [
+                "CWE-180",
+                "CWE-284"
+              ]
+            },
+            {
+              "title": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-p9ff-h696-f583",
+              "cvss": 0,
+              "cwe": [
+                "CWE-200",
+                "CWE-306"
+              ]
+            },
+            {
+              "title": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-v6wh-96g9-6wx3",
+              "cvss": 0,
+              "cwe": [
+                "CWE-73",
+                "CWE-522"
+              ]
+            },
+            {
+              "title": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-698v-4r3x-3vcv",
+              "cvss": 0,
+              "cwe": [
+                "CWE-78"
+              ]
+            },
+            {
+              "title": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-r825-w8mm-5pxw",
+              "cvss": 0,
+              "cwe": [
+                "CWE-88"
+              ]
+            },
+            {
+              "title": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+              "severity": "high",
+              "url": "https://github.com/advisories/GHSA-587h-7wmj-h5pm",
+              "cvss": 0,
+              "cwe": [
+                "CWE-77"
+              ]
+            },
+            {
+              "title": "Vite: Cross origin script execution through Vite custom middleware",
+              "severity": "low",
+              "url": "https://github.com/advisories/GHSA-9jrq-w75r-8gcw",
+              "cvss": 0,
+              "cwe": [
+                "CWE-80"
+              ]
+            },
+            {
+              "title": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-rq7h-c2jc-7f22",
+              "cvss": 0,
+              "cwe": [
+                "CWE-22",
+                "CWE-284"
+              ]
+            },
+            {
+              "title": "vite: `server.fs.deny` bypass on Windows alternate paths",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-fx2h-pf6j-xcff",
+              "cvss": 0,
+              "cwe": [
+                "CWE-22",
+                "CWE-200"
+              ]
+            }
+          ]
+        },
+        {
+          "package": "yaml",
+          "severity": "moderate",
+          "range": "1.0.0 - 1.10.2 || 2.0.0 - 2.8.2",
+          "fixAvailable": true,
+          "advisories": [
+            {
+              "title": "yaml is vulnerable to Stack Overflow via deeply nested YAML collections",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-48c2-rrv3-qjmp",
+              "cvss": 4.3,
+              "cwe": [
+                "CWE-674"
+              ]
+            },
+            {
+              "title": "yaml is vulnerable to Stack Overflow via deeply nested YAML collections",
+              "severity": "moderate",
+              "url": "https://github.com/advisories/GHSA-48c2-rrv3-qjmp",
+              "cvss": 4.3,
+              "cwe": [
+                "CWE-674"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "zap_frontend": [
+    {
+      "alert": "Missing Anti-clickjacking Header",
+      "risk": "Medium",
+      "cweid": "1021",
+      "wascid": "15",
+      "instances": 4,
+      "sample_url": "http://atlas-web/",
+      "solution": "Modern Web browsers support the Content-Security-Policy and X-Frame-Options HTTP headers. Ensure one of them is set on all web pages returned by your site/app.\nIf you expect the page to be framed only"
+    },
+    {
+      "alert": "Content Security Policy (CSP) Header Not Set",
+      "risk": "Medium",
+      "cweid": "693",
+      "wascid": "15",
+      "instances": 4,
+      "sample_url": "http://atlas-web/",
+      "solution": "Ensure that your web server, application server, load balancer, etc. is configured to set the Content-Security-Policy header."
+    },
+    {
+      "alert": "Modern Web Application",
+      "risk": "Informational",
+      "cweid": "-1",
+      "wascid": "-1",
+      "instances": 4,
+      "sample_url": "http://atlas-web/",
+      "solution": "This is an informational alert and so no changes are required."
+    },
+    {
+      "alert": "Server Leaks Version Information via \"Server\" HTTP Response Header Field",
+      "risk": "Low",
+      "cweid": "497",
+      "wascid": "13",
+      "instances": 7,
+      "sample_url": "http://atlas-web/",
+      "solution": "Ensure that your web server, application server, load balancer, etc. is configured to suppress the \"Server\" header or provide generic details."
+    },
+    {
+      "alert": "Sub Resource Integrity Attribute Missing",
+      "risk": "Medium",
+      "cweid": "345",
+      "wascid": "15",
+      "instances": 8,
+      "sample_url": "http://atlas-web/",
+      "solution": "Provide a valid integrity attribute to the tag."
+    },
+    {
+      "alert": "X-Content-Type-Options Header Missing",
+      "risk": "Low",
+      "cweid": "693",
+      "wascid": "15",
+      "instances": 7,
+      "sample_url": "http://atlas-web/",
+      "solution": "Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for all web pages.\nIf possible, ensure that the end u"
+    },
+    {
+      "alert": "Timestamp Disclosure - Unix",
+      "risk": "Low",
+      "cweid": "497",
+      "wascid": "13",
+      "instances": 1,
+      "sample_url": "http://atlas-web/assets/index-CxgBFO2N.js",
+      "solution": "Manually confirm that the timestamp data is not sensitive, and that the data cannot be aggregated to disclose exploitable patterns."
+    }
+  ],
+  "zap_api": [
+    {
+      "alert": "Cross-Domain Misconfiguration",
+      "risk": "Medium",
+      "cweid": "264",
+      "wascid": "14",
+      "instances": 1,
+      "sample_url": "http://atlas-api:4000/openapi.json",
+      "solution": "Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).\nConfigure the \"Access-Control-Allow-Origin\" HTTP header to a more restrictive s"
+    },
+    {
+      "alert": "X-Content-Type-Options Header Missing",
+      "risk": "Low",
+      "cweid": "693",
+      "wascid": "15",
+      "instances": 1,
+      "sample_url": "http://atlas-api:4000/openapi.json",
+      "solution": "Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for all web pages.\nIf possible, ensure that the end u"
+    },
+    {
+      "alert": "Server Leaks Information via \"X-Powered-By\" HTTP Response Header Field(s)",
+      "risk": "Low",
+      "cweid": "497",
+      "wascid": "13",
+      "instances": 1,
+      "sample_url": "http://atlas-api:4000/openapi.json",
+      "solution": "Ensure that your web server, application server, load balancer, etc. is configured to suppress \"X-Powered-By\" headers."
+    }
+  ]
+}

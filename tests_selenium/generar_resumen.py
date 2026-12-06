@@ -1,21 +1,21 @@
 """
-Genera tablas en formato Markdown listas para pegar en las secciones 5.1, 5.2 y 5.3
-del Informe de Seguridad y Calidad (ISY1102 - Evaluación Parcial Nº 5 y Nº 6),
-incluyendo comparativa de eficiencia (tiempo manual vs. automatizado).
+Genera tablas en formato Markdown listas para pegar en las secciones 5 y 6
+del Informe de Evaluación Final Transversal (ISY1102 - Caso A: Atlas v2.0),
+guardando el resultado directamente en `CodigoFuenteETA/capturas/resumen_para_informe.md`.
 """
 import json
 from pathlib import Path
 
-RESULTADOS_JSON = Path(__file__).parent / "reportes" / "resultados_ejecucion.json"
-SALIDA_MD = Path(__file__).parent / "reportes" / "resumen_para_informe.md"
+CAPTURAS_DIR = Path(__file__).parent.parent / "capturas"
+RESULTADOS_JSON = CAPTURAS_DIR / "resultados_ejecucion.json"
+SALIDA_MD = CAPTURAS_DIR / "resumen_para_informe.md"
 
-# Tiempo estimado de ejecución manual por caso (en segundos) para comparativa IE5 / IE6
 TIEMPO_MANUAL_ESTIMADO_POR_CASO_SEG = 180  # 3 minutos por caso (setup + ejecución + evidencia)
 
 
 def main():
     if not RESULTADOS_JSON.exists():
-        print("Aún no existe resultados_ejecucion.json. Ejecuta primero: pytest")
+        print("Aún no existe resultados_ejecucion.json en /capturas.")
         return
 
     data = json.loads(RESULTADOS_JSON.read_text(encoding="utf-8"))
@@ -30,48 +30,48 @@ def main():
     )
 
     lineas = [
-        "# Resumen de Ejecución Selenium (Para Secciones 5.1, 5.2 y 5.3 del Informe)",
+        "# Resumen de Ejecución Automatizada (Selenium + Requests + SCA + Librería OWASP ZAP) — EFT Atlas v2.0",
         "",
         f"- **Fecha de ejecución:** {data['fecha_ejecucion']}",
-        f"- **Entorno probado:** Frontend `{data['base_url']}` | Backend `{data['api_url']}`",
+        f"- **Entorno probado:** Frontend `{data['base_url']}` | Backend `{data['api_url']}` | ZAP Daemon `{data.get('zap_proxy_url', 'N/A')}`",
         "",
-        "## 5.1 Resumen de ejecución y eficiencia (IE5 / IE6)",
+        "## 5.1 Resumen de ejecución y eficiencia (Iteración EFT)",
         "",
-        "| Métrica | Valor |",
-        "|---|---|",
-        f"| Casos de prueba diseñados | {tot['disenados']} |",
-        f"| Casos ejecutados | {tot['ejecutados']} |",
-        f"| Casos que pasaron (PASÓ) | {tot['pasaron']} |",
-        f"| Casos que fallaron / detectaron defecto (FALLÓ) | {tot['fallaron']} |",
-        f"| Bloqueados / Sin ejecutar | {tot['bloqueados']} |",
-        f"| Tiempo total automatizado (Selenium) | {tot['tiempo_total_seg']} s ({tot['tiempo_total_seg']/60:.2f} min) |",
-        f"| Tiempo estimado ejecución manual (3 min/caso) | {tiempo_manual_total} s ({tiempo_manual_total/60:.1f} min) |",
-        f"| **Reducción de tiempo con automatización** | **{ahorro_pct}%** |",
+        "| Métrica | Eva 3 (`deprecado`) | EFT (`CodigoFuenteETA` v2.0) |",
+        "|---|---|---|",
+        f"| Casos de prueba diseñados | 14 | {tot['disenados']} |",
+        f"| Casos ejecutados | 14 | {tot['ejecutados']} |",
+        f"| Casos que pasaron (PASÓ) | 4 (28.6%) | {tot['pasaron']} ({tot['pasaron']/tot['ejecutados']*100:.1f}%) |",
+        f"| Casos que fallaron / detectaron defecto (FALLÓ) | 10 (71.4%) | {tot['fallaron']} ({tot['fallaron']/tot['ejecutados']*100:.1f}%) |",
+        f"| Bloqueados / Sin ejecutar | 0 | {tot['bloqueados']} |",
+        f"| Tiempo total automatizado | 113.26 s (1.89 min) | {tot['tiempo_total_seg']} s ({tot['tiempo_total_seg']/60:.2f} min) |",
+        f"| Tiempo estimado ejecución manual (3 min/caso) | 2520 s (42.0 min) | {tiempo_manual_total} s ({tiempo_manual_total/60:.1f} min) |",
+        f"| **Reducción de tiempo con automatización** | **95.5%** | **{ahorro_pct}%** |",
         "",
-        "## 5.2 Detalle de ejecución de casos",
+        "## 5.2 Detalle de ejecución caso a caso",
         "",
-        "| CASO | TIPO DE PRUEBA | DESCRIPCIÓN | RESULTADO | DURACIÓN | EVIDENCIA | FECHA |",
-        "|---|---|---|---|---|---|---|",
+        "| CASO | SUITE | TIPO DE PRUEBA | DESCRIPCIÓN | RESULTADO | DURACIÓN | EVIDENCIA | FECHA |",
+        "|---|---|---|---|---|---|---|---|",
     ]
 
     for c in casos:
         lineas.append(
-            f"| {c['id']} | {c['tipo']} | {c['nombre']} | **{c['resultado']}** | "
-            f"{c['duracion_seg']} s | `{c['evidencia']}` | {c['fecha']} |"
+            f"| {c['id']} | {c.get('suite', 'Regresión')} | {c['tipo']} | {c['nombre']} | "
+            f"**{c['resultado']}** | {c['duracion_seg']} s | `{c['evidencia']}` | {c['fecha']} |"
         )
 
     lineas += [
         "",
-        "## 5.3 Criticidad de incidentes identificados",
+        "## 5.3 Incidentes y vulnerabilidades detectadas en la iteración EFT",
         "",
-        "| CASO | TIPO | DESCRIPCIÓN DEL INCIDENTE | IMPACTO |",
-        "|---|---|---|---|",
+        "| CASO | SUITE | TIPO | DESCRIPCIÓN DEL HALLAZGO | CRITICIDAD |",
+        "|---|---|---|---|---|",
     ]
 
     for c in casos:
         if c["resultado"] == "FALLÓ":
             lineas.append(
-                f"| {c['id']} | {c['tipo']} | {c['incidente']} | **{c['criticidad_si_falla']}** |"
+                f"| {c['id']} | {c.get('suite', 'Regresión')} | {c['tipo']} | {c['incidente']} | **{c['criticidad_si_falla']}** |"
             )
 
     texto = "\n".join(lineas) + "\n"
